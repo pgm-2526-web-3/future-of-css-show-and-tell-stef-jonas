@@ -3,7 +3,7 @@
   overflow-x: auto;
   margin: 3rem auto;
   display: flex;
-  gap: 1rem;
+  gap: 2rem;
   flex-wrap: nowrap;
   scroll-behavior: smooth;
   anchor-name: --carousel;
@@ -25,6 +25,11 @@
   color: white;
   border-radius: 50%;
 }
+
+.card::scroll-marker:target-current {
+  background-color: hotpink;
+}
+
 .carousel::-webkit-scrollbar {
   display: none;
 }
@@ -68,15 +73,15 @@
 }
 
 .card {
-  aspect-ratio: 5/3;
   scroll-snap-align: start;
-  flex: 0 0 20rem;
+  flex: 0 0 15rem;
   height: auto;
+  width: 15rem;
   padding: 1rem;
-  width: 90%;
+
   border-radius: 0.5rem;
   align-content: center;
-  background-color: gold;
+  background-color: hotpink;
 }
 
 @media (max-width: 31.25rem) {
